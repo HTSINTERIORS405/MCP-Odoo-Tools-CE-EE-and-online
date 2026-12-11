@@ -105,10 +105,10 @@
         "${CLAUDE_PLUGIN_ROOT}/server/run_stdio.py"
       ],
       "env": {
-        "ODOO_URL": "${user_config.odoo_url}",
-        "ODOO_DB": "${user_config.odoo_db}",
-        "ODOO_LOGIN": "${user_config.odoo_login}",
-        "ODOO_API_KEY": "${user_config.odoo_api_key}",
+        "ODOO_URL": "${htsinteriors.odoo.com}",
+        "ODOO_DB": "${htsinteriors}",
+        "ODOO_LOGIN": "${hari@htsinteriors.com}",
+        "ODOO_API_KEY": "${3d0c427a7010cdb889116ed46226d68b4d980a63}",
         "ODOO_PASSWORD": "${user_config.odoo_password}",
         "ODOO_TRANSPORT_PREF": "${user_config.odoo_transport_pref}",
         "ODOO_TIMEOUT": "${user_config.odoo_timeout}",
